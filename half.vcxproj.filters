@@ -5,28 +5,13 @@
       <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
       <Extensions>h;hpp;hxx;hm;inl;inc;xsd</Extensions>
     </Filter>
-    <Filter Include="Dokumentationsdateien">
-      <UniqueIdentifier>{64cee319-aa66-42b8-9864-c29216199535}</UniqueIdentifier>
-      <Extensions>dox;md</Extensions>
-    </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="doc\half.hpp">
-      <Filter>Dokumentationsdateien</Filter>
-    </ClInclude>
     <ClInclude Include="include\half.hpp">
       <Filter>Headerdateien</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
-    <None Include="Doxyfile">
-      <Filter>Dokumentationsdateien</Filter>
-    </None>
-    <None Include="ProjectWeb">
-      <Filter>Dokumentationsdateien</Filter>
-    </None>
-    <None Include="doc\ProjectWeb.md">
-      <Filter>Dokumentationsdateien</Filter>
-    </None>
+    <None Include="Doxyfile" />
   </ItemGroup>
 </Project>

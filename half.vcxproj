@@ -75,13 +75,10 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClInclude Include="doc\half.hpp" />
     <ClInclude Include="include\half.hpp" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="doc\ProjectWeb.md" />
     <None Include="Doxyfile" />
-    <None Include="ProjectWeb" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
